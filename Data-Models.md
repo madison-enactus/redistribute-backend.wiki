@@ -3,7 +3,7 @@
 2. Address
 3. Phone Number
 
-**Receivers**
+**Receiver Centers**
 1. Name
 2. Address
 3. Phone Number
