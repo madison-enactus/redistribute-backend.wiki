@@ -1,0 +1,1 @@
+<Food Type or Name> <Quantity in lbs> <deadline>
