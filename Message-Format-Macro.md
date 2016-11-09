@@ -1,1 +1,1 @@
-<Food Type or Name> <Quantity in lbs> <deadline>
+food Type or Name, Quantity in lbs, deadline
